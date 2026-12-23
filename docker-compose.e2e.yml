@@ -8,7 +8,7 @@
 services:
   e2e:
     # Playwright and its browsers, at the same version as the @playwright/test in package.json.
-    image: mcr.microsoft.com/playwright:v1.64.1-noble@sha256:7852dc5a7d72f5fe458a597d690f6c42fbc8e9e26ddfa95f8e6ef552558d9bbf
+    image: mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
     network_mode: service:console
     working_dir: /work
     # Run as the person who started it, so what the tests write (reports, screenshots) is theirs.
